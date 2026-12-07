@@ -120,3 +120,14 @@ node scripts/ocr-verify.mjs --in samples/示例账目-识别结果.md --out /tmp
 - [MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) · OpenBMB · Apache 2.0 — 认字
 - [SenseVoice](https://github.com/QwenAudio/SenseVoice) · FunAudioLLM — 语音转写
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) · [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) — 推理引擎
+
+## 演示页
+
+`demo.html` —— 单文件、无依赖，双击就能开（或 `python3 -m http.server` 后访问）。
+
+包含：四步链路 → 同一页两种结果对照 → 实测数据表 → 两条纪律 → 四条已知边界。
+页面上的数字全部来自上面那些实测，不是摆拍。
+
+```bash
+python3 -m http.server 8100   # 然后开 http://127.0.0.1:8100/demo.html
+```
