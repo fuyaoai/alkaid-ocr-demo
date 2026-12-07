@@ -90,12 +90,30 @@ node scripts/ocr-verify.mjs --in enhanced.md --out verified.md \
 权重：`openbmb/MiniCPM-OCR-1.0-gguf`（Q8_0 812MB + mmproj 901MB）。
 常驻内存实测 ~1.25GB（M1）；冷启约 21s，热启 2–4s，所以做成按需起停。
 
+## 复现：合成样例
+
+`samples/` 里是结构同构的合成数据（真实案件材料含当事人姓名，不进仓库）：
+
+```bash
+# 规则层，不需要模型
+node scripts/ocr-verify.mjs --in samples/示例账目-识别结果.md --out /tmp/ok.md  --mode rules
+#   → checked 1, passed 1（30 笔加总 = 131,628）
+node scripts/ocr-verify.mjs --in samples/示例账目-合计被改错.md --out /tmp/bad.md --mode rules
+#   → checked 1, flagged 1（差 2,000，被拦）
+
+# 带盲读，把 samples/示例账目-扫描件.png 放成 page-01.png
+node scripts/ocr-verify.mjs --in samples/示例账目-识别结果.md --out /tmp/ok.md \
+     --server http://127.0.0.1:18499 --work /tmp/pages
+#   → 规则 131,628 ✓ + 盲读 131,628 ✓（19.9s）→ pass
+```
+
 ## 已知边界
 
 - **结果检查目前只覆盖「有合计行可核的表格」。** 没有合计行的表、纯文本页、手写件，模型答不出锚点，一律判「未核」——**未核不等于通过**，如实标注。
 - **逐行抽检不可靠**（见纪律 ②），所以单行金额错误目前查不出来。这是当前最大的缺口。
+- **盲读依赖图上真有合计行。** 2026-12-07 实测：一张被裁掉底部（合计行不在图上）的表格，模型答出的是某行明细金额而非合计——它没撒谎，是图不全。这类情况会被判「不一致」拦下，不会误放行。
 - 识别增强只有 macOS 版；Windows 走系统 OCR。
-- 一次盲读约 24s，13 页里只对通过规则检查的页做，不会全量跑。
+- 一次盲读约 20–24s，13 页里只对通过规则检查的页做，不会全量跑。
 
 ## 第三方
 

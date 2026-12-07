@@ -1,5 +1,6 @@
 node_modules/
-*.png
 *.pdf
 *.dmg
 .DS_Store
+# 真实案件材料绝不进仓；samples/ 里只放合成图
+!samples/*.png

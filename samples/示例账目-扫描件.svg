@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1140" font-family="PingFang SC, Heiti SC, sans-serif">
+<rect width="760" height="1140" fill="#fff"/>
+<text x="300" y="34" font-size="20" font-weight="600">示例账目汇总表（合成数据）</text>
+<line x1="20" y1="48" x2="740" y2="48" stroke="#333" stroke-width="1.5"/>
+<text x="40" y="72" font-size="15" font-weight="600">时间</text>
+<text x="190" y="72" font-size="15" font-weight="600">类目</text>
+<text x="470" y="72" font-size="15" font-weight="600">金额</text>
+<text x="620" y="72" font-size="15" font-weight="600">备注</text>
+<line x1="20" y1="82" x2="740" y2="82" stroke="#333" stroke-width="1"/>
+<text x="40" y="104" font-size="14">2025-03-04</text>
+<text x="190" y="104" font-size="14">铁丝 2 捆、钢钉 2 盒</text>
+<text x="470" y="104" font-size="14">120</text>
+<text x="620" y="104" font-size="14"></text>
+<text x="40" y="138" font-size="14">2025-03-04</text>
+<text x="190" y="138" font-size="14">塑料网 3 捆</text>
+<text x="470" y="138" font-size="14">273</text>
+<text x="620" y="138" font-size="14"></text>
+<text x="40" y="172" font-size="14">2025-03-11</text>
+<text x="190" y="172" font-size="14">雏鸡代养费</text>
+<text x="470" y="172" font-size="14">17,700</text>
+<text x="620" y="172" font-size="14">已付</text>
+<text x="40" y="206" font-size="14">2025-03-11</text>
+<text x="190" y="206" font-size="14">饮水配件</text>
+<text x="470" y="206" font-size="14">75</text>
+<text x="620" y="206" font-size="14"></text>
+<text x="40" y="240" font-size="14">2025-03-11</text>
+<text x="190" y="240" font-size="14">饮水碗 50 个</text>
+<text x="470" y="240" font-size="14">48</text>
+<text x="620" y="240" font-size="14"></text>
+<text x="40" y="274" font-size="14">2025-03-12</text>
+<text x="190" y="274" font-size="14">水管</text>
+<text x="470" y="274" font-size="14">300</text>
+<text x="620" y="274" font-size="14">已付</text>
+<text x="40" y="308" font-size="14">2025-03-18</text>
+<text x="190" y="308" font-size="14">饲料</text>
+<text x="470" y="308" font-size="14">13,960</text>
+<text x="620" y="308" font-size="14">收讫</text>
+<text x="40" y="342" font-size="14">2025-03-25</text>
+<text x="190" y="342" font-size="14">塑料网 6 卷</text>
+<text x="470" y="342" font-size="14">722</text>
+<text x="620" y="342" font-size="14"></text>
+<text x="40" y="376" font-size="14">2025-04-02</text>
+<text x="190" y="376" font-size="14">兽药 8 盒</text>
+<text x="470" y="376" font-size="14">600</text>
+<text x="620" y="376" font-size="14">见证</text>
+<text x="40" y="410" font-size="14">2025-04-02</text>
+<text x="190" y="410" font-size="14">添加剂 10 袋</text>
+<text x="470" y="410" font-size="14">200</text>
+<text x="620" y="410" font-size="14">见证</text>
+<text x="40" y="444" font-size="14">2025-04-09</text>
+<text x="190" y="444" font-size="14">兽药 4 盒</text>
+<text x="470" y="444" font-size="14">300</text>
+<text x="620" y="444" font-size="14">见证</text>
+<text x="40" y="478" font-size="14">2025-05-06</text>
+<text x="190" y="478" font-size="14">鹅 3 只</text>
+<text x="470" y="478" font-size="14">300</text>
+<text x="620" y="478" font-size="14"></text>
+<text x="40" y="512" font-size="14">2025-05-20</text>
+<text x="190" y="512" font-size="14">饲料 90 斤 5 包</text>
+<text x="470" y="512" font-size="14">675</text>
+<text x="620" y="512" font-size="14">见证</text>
+<text x="40" y="546" font-size="14">2025-06-03</text>
+<text x="190" y="546" font-size="14">饲料</text>
+<text x="470" y="546" font-size="14">15,170</text>
+<text x="620" y="546" font-size="14">收讫</text>
+<text x="40" y="580" font-size="14">2025-06-17</text>
+<text x="190" y="580" font-size="14">饲料</text>
+<text x="470" y="580" font-size="14">17,700</text>
+<text x="620" y="580" font-size="14">收讫</text>
+<text x="40" y="614" font-size="14">2025-07-01</text>
+<text x="190" y="614" font-size="14">草籽 15 斤</text>
+<text x="470" y="614" font-size="14">120</text>
+<text x="620" y="614" font-size="14"></text>
+<text x="40" y="648" font-size="14">2025-07-15</text>
+<text x="190" y="648" font-size="14">稻壳上车费</text>
+<text x="470" y="648" font-size="14">80</text>
+<text x="620" y="648" font-size="14">见证</text>
+<text x="40" y="682" font-size="14">2025-07-16</text>
+<text x="190" y="682" font-size="14">电线</text>
+<text x="470" y="682" font-size="14">120</text>
+<text x="620" y="682" font-size="14"></text>
+<text x="40" y="716" font-size="14">2025-08-05</text>
+<text x="190" y="716" font-size="14">稻壳上车费</text>
+<text x="470" y="716" font-size="14">100</text>
+<text x="620" y="716" font-size="14"></text>
+<text x="40" y="750" font-size="14">2025-08-21</text>
+<text x="190" y="750" font-size="14">尼龙布</text>
+<text x="470" y="750" font-size="14">135</text>
+<text x="620" y="750" font-size="14"></text>
+<text x="40" y="784" font-size="14">2025-09-09</text>
+<text x="190" y="784" font-size="14">稻壳上车费</text>
+<text x="470" y="784" font-size="14">60</text>
+<text x="620" y="784" font-size="14"></text>
+<text x="40" y="818" font-size="14">2025-09-23</text>
+<text x="190" y="818" font-size="14">铁丝</text>
+<text x="470" y="818" font-size="14">60</text>
+<text x="620" y="818" font-size="14"></text>
+<text x="40" y="852" font-size="14">2026-01-08</text>
+<text x="190" y="852" font-size="14">饲料</text>
+<text x="470" y="852" font-size="14">13,960</text>
+<text x="620" y="852" font-size="14"></text>
+<text x="40" y="886" font-size="14">2026-01-09</text>
+<text x="190" y="886" font-size="14">饲料</text>
+<text x="470" y="886" font-size="14">40,460</text>
+<text x="620" y="886" font-size="14"></text>
+<text x="40" y="920" font-size="14">2026-02-04</text>
+<text x="190" y="920" font-size="14">饲料 360 斤</text>
+<text x="470" y="920" font-size="14">540</text>
+<text x="620" y="920" font-size="14">见证</text>
+<text x="40" y="954" font-size="14">2026-02-11</text>
+<text x="190" y="954" font-size="14">饲料 500 斤</text>
+<text x="470" y="954" font-size="14">750</text>
+<text x="620" y="954" font-size="14"></text>
+<text x="40" y="988" font-size="14">2026-02-18</text>
+<text x="190" y="988" font-size="14">粉料 2040 斤</text>
+<text x="470" y="988" font-size="14">3,430</text>
+<text x="620" y="988" font-size="14"></text>
+<text x="40" y="1022" font-size="14">2026-02-18</text>
+<text x="190" y="1022" font-size="14">药品</text>
+<text x="470" y="1022" font-size="14">200</text>
+<text x="620" y="1022" font-size="14"></text>
+<text x="40" y="1056" font-size="14">2026-03-03</text>
+<text x="190" y="1056" font-size="14">粉料</text>
+<text x="470" y="1056" font-size="14">3,370</text>
+<text x="620" y="1056" font-size="14"></text>
+<text x="40" y="1090" font-size="14">2026-03-03</text>
+<text x="190" y="1090" font-size="14">药品</text>
+<text x="470" y="1090" font-size="14">100</text>
+<text x="620" y="1090" font-size="14"></text>
+<line x1="20" y1="1106" x2="740" y2="1106" stroke="#333" stroke-width="1"/>
+<text x="190" y="1132" font-size="15" font-weight="600">合计</text>
+<text x="470" y="1132" font-size="15" font-weight="600">¥131,628</text>
+</svg>
